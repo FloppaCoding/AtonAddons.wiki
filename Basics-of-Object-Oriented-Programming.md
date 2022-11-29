@@ -33,6 +33,8 @@ blueCar.fuelUp()
 ```
 This will set the `fuleLevel` variable of the `blueCar` Object to 1.0 while the `redCar` remains unaffected.
 
+For more information on this check out the [Kotlin Docs](https://kotlinlang.org/docs/classes.html).
+
 ## Inheritance
 An important aspect of Classes is that you can inherit from classes. 
 The Idea here is that you can have different classes which all share a certain set of properties and methods. 
@@ -54,5 +56,26 @@ class Car(color: String, val driverSide: String) : Vehicle(color) {}
 ```
 This class would now behave the same as the Car class we defined earlier and you would still be able to invoke `blueCar.fuelUp()` if we would have used this definition earlier.
 
+For more information on this check out the [Kotlin Docs](https://kotlinlang.org/docs/inheritance.html).
+
+## Types
+Kotlin in a strictly typed language. 
+This means that you always have to specify what kind of data your variables store, or your functions accept as inputs.
+In code you specify the type of your variables and function inputs like:
+```kotlin
+var name: Sting = ...
+
+fun doSomething(parameter: Int) { ... }
+```
+The compiler helps you out here, and does that for you when the type is implicitly already given by the value you assign to a variable.
+
+Since everything is an Object, so is the data you use and store. 
+Therefore Types are Classes.
+
+Get more info from the official documentation [here](https://kotlinlang.org/docs/basic-types.html) and on the following pages. 
+I would also recommend checking out the page on [Null Safety](https://kotlinlang.org/docs/null-safety.html).
+
+
 ## Further reading 
+- [The official Kotlin Documentation](https://kotlinlang.org/docs/home.html). Especially check out the sections `Basics`and `Concepts`.
 - [A bit more in depth introduction that is not to lenghty](https://www.geeksforgeeks.org/introduction-of-object-oriented-programming/).
