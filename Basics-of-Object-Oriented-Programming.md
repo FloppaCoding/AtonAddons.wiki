@@ -72,7 +72,7 @@ The compiler helps you out here, and does that for you when the type is implicit
 Since everything is an Object, so is the data you use and store. 
 Therefore Types are Classes.
 
-Get more info from the official documentation [here](https://kotlinlang.org/docs/basic-types.html) and on the following pages. 
+Get more info from the official documentation [here](https://kotlinlang.org/docs/basic-types.html) and on the following pages. <br>
 I would also recommend checking out the page on [Null Safety](https://kotlinlang.org/docs/null-safety.html).
 
 
