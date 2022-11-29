@@ -1,1 +1,17 @@
-Welcome to the AtonAddons wiki!
+# Overview
+The aim of this wiki is to provide you will all the necessary information so that you can start making your own modules for this mod or a complete mod of your own.
+
+This entails an introduction into Forge based modding, and a documentation of this mod in particular.
+
+## Getting started
+The first thing you will need before you can start coding is an IDE. Check out `COMING SOON` to get started with that.
+
+You will also need some basic knowledge of programming in Kotlin and working with forge.
+<br>
+If you are new to programming you should definitely check out this [Introduction into object oriented programming](https://github.com/FloppaCoding/AtonAddons/wiki/Basics-of-Object-Oriented-Programming). 
+<br>
+You should also check out this [Introduction into Forge modding](https://github.com/FloppaCoding/AtonAddons/wiki/Forge-Mod-Introduction). 
+
+## Making your own Modules
+COMIGN SOON
+
