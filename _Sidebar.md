@@ -1,4 +1,4 @@
 # Index
- [Home](https://github.com/FloppaCoding/AtonAddons/wiki)
+### [Home](https://github.com/FloppaCoding/AtonAddons/wiki)
 
- [Getting Started](https://github.com/FloppaCoding/AtonAddons/wiki/Getting-started)
+### [Getting Started](https://github.com/FloppaCoding/AtonAddons/wiki/Getting-started)
