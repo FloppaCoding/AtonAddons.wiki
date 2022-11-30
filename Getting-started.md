@@ -22,7 +22,7 @@ Once that is done open IDEA and from the top left corner select `File -> Open...
 <br>
 ![file -> Open ](resources/gettingStarted/fileOpen.png)
 <br>
-In the window that then opens navigate to the directory to which you unpacked the Source code earlier anc click `OK`.
+In the window that then opens navigate to the directory to which you unpacked the Source code earlier and click `OK`.
 <br>
 ![open File wondow](resources/gettingStarted/openFileOrProject.png)
 
