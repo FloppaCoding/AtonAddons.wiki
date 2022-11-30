@@ -4,7 +4,8 @@ The aim of this wiki is to provide you will all the necessary information so tha
 This entails an introduction into Forge based modding, and a documentation of this mod in particular.
 
 ## Getting started
-The first thing you will need before you can start coding is an IDE. Check out `COMING SOON` to get started with that.
+The first thing you will need before you can start coding is an IDE. Check out [this guide](./Getting-started.md) to 
+get started with that.
 
 You will also need some basic knowledge of programming in Kotlin and working with forge.
 <br>
