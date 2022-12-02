@@ -41,18 +41,8 @@ To solve that you will need mixins.
 Mixins allow you to "mixin" your own code into the Minecraft code and directly modify it. This allows you to create 
 custom events and way more.
 
-A general thing to keep in mind with mixins is that many multiple mods might end trying to modify the same part of 
-Minecraft code, which can lead to a lot of unexpected problems. So I recommend that unless required it is generally 
-best to use a little mixins as possible. 
-
-Something else that is good practice when working with mixins, is to do as little coding as possible within the 
-mixin itself. Instead, it is better to use forge events or directly reference a method that you have implemented 
-within your code. On top of that I recommend that whenever you just want to access properties from within your mixin 
-that you don't directly reference the value, but instead use a custom getter function that gets the value for you.
-The purpose of this is to make the code more organized.
-
-I will not go into detail on how to use mixins here for now. `COMING SOON?`
-But you can use the following resources to read more about mixins.
+This should be all you need to know for now, and I will not go into detail on how to use mixins here for now. 
+If you want to know more you can use the following resources to read more about mixins.
 
 The best starting point to learn more about mixins might be [this](https://fabricmc.net/wiki/tutorial:mixin_introduction) 
 page in the Fabric Wiki. Although it's not forge the mixin stuff is still pretty much the same.
@@ -62,3 +52,13 @@ understand the core functionality.
 <br>
 You can also check out the [official documentation](https://github.com/SpongePowered/Mixin/wiki), but that 
 unfortunately is incomplete especially when it comes to how to use mixins.
+
+A general thing to keep in mind with mixins is that multiple mods might end trying to modify the same part of
+Minecraft code, which can lead to a lot of unexpected problems. So I recommend that unless required it is generally
+best to use as little mixins as possible.
+
+Something else that is good practice when working with mixins, is to do as little coding as possible within the
+mixin itself. Instead, it is better to use forge events or directly reference a method that you have implemented
+within your code. On top of that I recommend that whenever you just want to access properties from within your mixin
+that you don't directly reference the value, but instead use a custom getter function that gets the value for you.
+The purpose of this is to make the code more organized.
