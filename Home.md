@@ -13,6 +13,7 @@ If you are new to programming you should definitely check out this [Introduction
 <br>
 You should also check out this [Introduction into Forge modding](https://github.com/FloppaCoding/AtonAddons/wiki/Forge-Mod-Introduction). 
 
-## Making your own Modules
-COMIGN SOON
+## Making your own Modules or Mods
+To learn to code Minecraft Mods I recommend you start by modifying an already existing Mod and adding your own code 
+to it. 
 
