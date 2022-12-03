@@ -36,7 +36,7 @@ By doing this you can for example make the keybinding perform an action when the
 To make your own module you have to inherit from the Module Class. 
 Generally you want exactly one Instance of your Module. 
 To achieve this kotlin allows you to directly create an Object for your Module, taking out the intermediate step of 
-creating and then instancing a Class. 
+creating and then instancing a Class.
 <br>
 This will then look like: 
 ```kotlin
@@ -53,6 +53,18 @@ You always have to supply the Module Constructor with at least a name for your M
 But you should also always specify a category. This determines where it will be listed in the GUI.
 And a description. This description is shown at the top of the advanced window in the gui and should contain a 
 general description of what your module does, and how to use it.
+
+Now to do that yourself you should locate the `atonaddons.module.impl` directory and choose the category you want 
+your module to be in. Right-click the directory for that category and click on `New -> kotlin Class/File`.
+<br>
+![New Kotlin File](./resources/modules/newModule.png)
+<br>
+In the menu that now opened select `Object` and type the desired name for your Module in the text field.
+<br>
+![New Mod 2](./resources/modules/newMod2.png)
+<br>
+In this file you can then code your Module.
+
 
 Something else you should get in the habit of doing is adding documentation comments to your code.
 Those comments are created with a backslash and two stars `/** COMMENT */`.
@@ -264,3 +276,10 @@ This is done with the `addSettings()` method that your Module inherits from the 
         )
     }
 ```
+
+## Adding your Module to the Module Manager
+
+The last step required to make your Module show up in the GUI and work, is to add it to the Module Manager.
+All you have to do for that is to locate `ModuleManager.kt` (just press shift twice and type it) and in there add 
+your module to the `modules` list.
+The order of that list influences the order in the GUI.
