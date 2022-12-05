@@ -41,7 +41,14 @@ But make sure that you select language level 8 in the dropdown below.
 <br>
 ![Project Structure](./resources/gettingStarted/projectStructure.png)
 
-Now hit `Apply` and it should resolve the error.
+Now hit `Apply` and it might already resolve the error.
+If you still get the error you need to also change your Gradle JVM.
+To do so press shift twice and type `Gradle JVM` then click the top result or manually navigate to it in the 
+settings `File -> Settings...`. 
+You should end up with a window looking like the following image.
+![Gradle JVM](./resources/gettingStarted/gradleJvm.png)
+In the highlighted dropdown select `Project SDK` and hit `Apply`.
+Now the error should be gone.
 
 
 ## Building the mod
