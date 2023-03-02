@@ -3,7 +3,7 @@ On this page i will guide you through the first steps you need to take before yo
 
 There are two things you need to be able to do. First you need to be able to build the mod, second you will need an IDE to help you with coding.
 
-The first thing you will need is the source code for them mod. Get the latest stable version [here](https://github.com/FloppaCoding/AtonAddons/releases/latest).
+The first thing you will need is the source code for the mod. Get the latest stable version [here](https://github.com/FloppaCoding/AtonAddons/releases/latest).
 There just click on either of the Source code downloads which look like this.
 <br>
 ![Screenshot of the download option](resources/gettingStarted/downloadSource.png "Download")

@@ -13,7 +13,7 @@ In code this looks like the following:
         // This code will be run when the world gets unloaded
     }
 ```
-Here the annotations `@SubscribeEvent` marks that the method is listening for events and the argument type `WorldEvent.Unload` specifies for which type of event you are listening.
+Here the annotation `@SubscribeEvent` marks that the method is listening for events and the argument type `WorldEvent.Unload` specifies for which type of event you are listening.
 <br>
 For this to work you need to register instances of classes in which you listen to these events to the Forge Event Bus.
 This can be done with:
@@ -22,9 +22,11 @@ MinecraftForge.EVENT_BUS.register(InstanceOfYourClass)
 ```
 
 With these event listeners you can realize most of the things you could want. 
+
 Something else you will need a lot is to access Objects, data and methods from within Minecraft.
 Some examples are the Player Object or other entities in the World. You can access all of that through the Minecraft 
-instance of the running game, which can be obtained `Minecraft.getMinecraft()`. For convenience, it is recommended 
+instance of the running game, which can be obtained through `Minecraft.getMinecraft()`. For convenience, it is 
+recommended 
 that you create a central reference to that Minecraft Instance once and just use that.
 ```kotlin
 val mc: Minecraft = Minecraft.getMinecraft()
